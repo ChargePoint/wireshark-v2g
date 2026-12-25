@@ -15,7 +15,7 @@ project provides a reference for protocol decode and analysis.
 
 ## Quickstart
 
-Select the approviate archive for the host machine that is being used
+Select the appropriate archive for the host machine that is being used
 * linux-x86_64
 * macos-x86_64
 * win64
@@ -24,7 +24,7 @@ Follow the instructions to install the prebuilt release images into
 Wireshark based on the platform.
 
 After the files are copied, restart Wireshark and these v2g plugins
-should now be listed in the __About Wirekshark__ screen on the Plugins
+should now be listed in the __About Wireshark__ screen on the Plugins
 tab. In the case of tshark, a command line option using `tshark -G plugins`
 will list what has been loaded.
 
