@@ -12,7 +12,7 @@
 
 
 /*
- * Compare the decode wide strings to an C string
+ * Compare the decoded wide string to a C string
  */
 static inline int
 exi_strncasecmp(const exi_character_t *s1, const char *s2, size_t n)
